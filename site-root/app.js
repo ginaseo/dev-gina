@@ -128,11 +128,6 @@
       printSkills.appendChild(renderSkillLi(id, 'print'));
     });
 
-    if (VARIANT_CONFIG[variant].skillsNote) {
-      document.getElementById('skills-note').hidden = false;
-      document.getElementById('pr-skills-note').hidden = false;
-    }
-
     console.assert(
       screenProjects.children.length === projectIds.length,
       'renderResume: screen project count mismatch for variant', variant
