@@ -80,10 +80,10 @@ var I18N = {
 
     'careers.c1.title': '리얼인벤션 | Backend Developer',
     'careers.c1.date': '2022.05 – 2023.09',
-    'careers.c1.meta': '전자정부프레임워크 기반 공공·연구기관 웹 시스템 4개 개발·운영',
-    'careers.c1.li1': '연구기관 신규 웹 시스템 백엔드 구축<ul><li>관리자 모듈 5개 구현</li><li>ERD·테이블 정의서·프로그램 명세서 등 설계 산출물 작성</li></ul>',
-    'careers.c1.li2': '운영 시스템 유지보수·기능 개선<ul><li>운영 모니터링, 오류 수정·기능 개선 반영</li></ul>',
-    'careers.c1.li3': '시스템 공통 검색 조건 추가<ul><li>공통 검색 VO에 신규 검색 조건 확장 적용</li></ul>',
+    'careers.c1.meta': 'eGovFrame 기반 공공·연구기관 웹 서비스 개발 및 운영',
+    'careers.c1.li1': '공공기관 업무 시스템의 데이터 관리 기능 개발',
+    'careers.c1.li2': '운영 환경과 시스템 안정성을 고려한 기능 개선 및 변경 사항 반영',
+    'careers.c1.li3': '정부 사업 운영 시스템 모니터링, 오류 수정 및 유지보수',
     'careers.c1.tech': '<b>Tech</b> Java · Spring · MyBatis · eGovFrame · MariaDB · JavaScript · JSP',
 
     'oss.c1.title': 'create-react-app',
@@ -182,10 +182,10 @@ var I18N = {
 
     'careers.c1.title': 'RealInvention | Backend Developer',
     'careers.c1.date': 'May 2022 – Sep 2023',
-    'careers.c1.meta': 'Built and operated 4 eGovFrame-based public/research-institute web systems',
-    'careers.c1.li1': 'Built the backend of a new research-institute web system<ul><li>Built 5 admin modules</li><li>Authored design deliverables — ERDs, table definitions, and program specs</li></ul>',
-    'careers.c1.li2': 'Maintained and improved operational systems<ul><li>Monitored operations and shipped bug fixes and feature improvements</li></ul>',
-    'careers.c1.li3': 'Added shared search conditions<ul><li>Extended the shared search VO with new search conditions</li></ul>',
+    'careers.c1.meta': 'eGovFrame-based web service development and operations for public and research institutions',
+    'careers.c1.li1': 'Developed data management features for public-sector business systems',
+    'careers.c1.li2': 'Improved features and shipped changes with the operating environment and system stability in mind',
+    'careers.c1.li3': 'Monitoring, bug fixes, and maintenance of a government-project operating system',
     'careers.c1.tech': '<b>Tech</b> Java · Spring · MyBatis · eGovFrame · MariaDB · JavaScript · JSP',
 
     'oss.c1.title': 'create-react-app',
