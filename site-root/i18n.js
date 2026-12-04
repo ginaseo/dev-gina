@@ -134,7 +134,7 @@ var I18N = {
     'projects.p1.title': 'Hermes Knowledge Engine · KRX Brief | Personal Knowledge & Data Automation',
     'projects.p1.date': 'Jun 2026 – Present',
     'projects.p1.quote': 'Tools that automatically accumulate conversation logs into a knowledge base and generate stock briefings',
-    'projects.p1.meta': 'Personal project (planning and design)',
+    'projects.p1.meta': 'Personal project',
     'projects.p1.li1': 'Automated the generation of knowledge repositories based on Slack and AI conversation logs',
     'projects.p1.li2': 'Connected MCP so other AI tools can query the knowledge base',
     'projects.p1.tech': '<b>Tech</b> Python · MCP · LLM · Obsidian · Slack API · KRX/OpenDART API · GitHub Actions',
