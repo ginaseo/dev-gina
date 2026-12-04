@@ -2,7 +2,7 @@ var I18N = {
   ko: {
     'header.avatar': '서',
     'header.name': '서진하',
-    'header.tagline': '백엔드 개발자 | AI 활용 업무 자동화 · 측정 기반 성능 개선',
+    'header.tagline': '백엔드 개발자 | 업무 자동화 구현 · 측정 기반 성능 개선',
     'header.pitch': '반복 업무를 <strong>자동화하여 사람이 더 가치 있는 일에 집중</strong>할 수 있는 환경을 만드는 데 관심이 많습니다.<br>문서화와 진행 상황 공유를 습관처럼 실천하며, <strong>함께 일하기 편한 개발 환경</strong>을 지향합니다.',
     'nav.timeline': '타임라인',
     'side.about': '소개',
@@ -94,7 +94,7 @@ var I18N = {
   en: {
     'header.avatar': 'G',
     'header.name': 'Jinha (Gina) Seo',
-    'header.tagline': 'Backend Developer | AI-Driven Work Automation · Measurement-Driven Performance',
+    'header.tagline': 'Backend Developer | Work Automation Implementation · Measurement-Driven Performance Improvement',
     'header.pitch': 'I\'m drawn to <strong>automating repetitive work so people can focus on what matters more</strong>.<br>I treat documentation and status-sharing as habits, aiming for <strong>a dev environment that\'s easy to work in together</strong>.',
     'nav.timeline': 'Timeline',
     'side.about': 'About',
@@ -163,7 +163,7 @@ var I18N = {
     'careers.c1.date': 'May 2022 – Sep 2023',
     'careers.c1.meta': 'eGovFrame-based web service development and operations for public and research institutions',
     'careers.c1.li1': 'Developed data management features for public-sector business systems',
-    'careers.c1.li2': 'Improved features and shipped changes with the operating environment and system stability in mind',
+    'careers.c1.li2': 'Implemented jsTree-based category management and improved the school-space feature',
     'careers.c1.li3': 'Monitoring, bug fixes, and maintenance of a government-project operating system',
     'careers.c1.tech': '<b>Tech</b> Java · Spring · MyBatis · eGovFrame · MariaDB · JavaScript · JSP',
 
