@@ -18,7 +18,7 @@ var I18N = {
     'projects.labelResult': '성과',
     'skills.li1': '<b>측정 기반 성능 개선</b> k6로 병목을 찾아 캐시 적용, list p95 1,455ms → 26ms (캐시·replica 2 함께 적용)',
     'skills.li2': '<b>이벤트·동시성 정합성</b> Kafka Outbox·Consumer 멱등성 적용, 재고 차감 동시성 테스트 작성 — k6 1,000 VU에서 재고 오류 0건',
-    'skills.li3': '<b>AI 레버리지</b> LLM·MCP 기반 자동화 파이프라인 및 MCP 서버 구현',
+    'skills.li3': '<b>AI 활용</b> LLM·MCP 기반 자동화 파이프라인 및 MCP 서버 구현',
     'skills.li4': '<b>공공 시스템 운영</b> 공공·연구기관 백엔드 개발·운영 4개 시스템',
     'header.tagline__backend': '백엔드 개발자 | 이벤트 기반 비동기 처리 구현 · 측정 기반 성능 개선',
     'header.tagline__ai': 'AI 에이전트 엔지니어 | LLM 자동화 파이프라인 구현 · 측정 기반 성능 개선',
@@ -71,7 +71,7 @@ var I18N = {
     'careers.c1.date': '2022.05 – 2023.09',
     'careers.c1.meta': 'eGovFrame 기반 공공·연구기관 웹 서비스 개발 및 운영',
     'careers.c1.li1': '공공기관 업무 시스템의 데이터 관리 기능 개발',
-    'careers.c1.li2': '운영 환경과 시스템 안정성을 고려한 기능 개선 및 변경 사항 반영',
+    'careers.c1.li2': 'jsTree 활용 카테고리 관리 구현 및 학교공간조성 기능 개선',
     'careers.c1.li3': '정부 사업 운영 시스템 모니터링, 오류 수정 및 유지보수',
     'careers.c1.tech': '<b>Tech</b> Java · Spring · MyBatis · eGovFrame · MariaDB · JavaScript · JSP',
 
