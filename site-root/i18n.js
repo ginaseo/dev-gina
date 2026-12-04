@@ -22,7 +22,7 @@ var I18N = {
     'skills.li4': '<b>공공 시스템 운영</b> 공공·연구기관 백엔드 개발·운영 4개 시스템',
     'header.tagline__backend': '백엔드 개발자 | 이벤트 기반 시스템 설계 · 측정 기반 성능 개선',
     'header.tagline__ai': 'AI 에이전트 엔지니어 | LLM 자동화 파이프라인 구축 · 측정 기반 성능 개선',
-    'header.pitch__backend': '공공·연구기관 웹 시스템 4개를 개발·운영한 <strong>백엔드 개발자</strong>입니다.<br>Java/Spring 실무를 기반으로 <strong>Kafka 이벤트·동시성 정합성을 설계</strong>하고, k6로 측정해 개선한 경험이 있습니다.',
+    'header.pitch__backend': '같은 목표를 향해, 예측 가능한 결과를 만들어 가는 <strong>백엔드 개발자</strong>입니다.<br><strong>5년의 CAD 경력</strong>과 백엔드 실무 1년 4개월의 경험으로 계획을 완성합니다.',
     'header.pitch__ai': 'Slack과 Claude Code에서 나눈 대화를 LLM으로 요약해 Obsidian 지식베이스를 자동으로 쌓고, 외부에서도 조회할 수 있도록 <strong>MCP 서버를 설계</strong>했습니다.<br>여러 서비스가 동시에 요청을 처리해도 데이터가 꼬이지 않게 설계하는 <strong>백엔드 엔지니어링 경험</strong>이 바탕에 있습니다.',
     'skills.li3__backend': '<b>성능 개선</b> k6 부하 테스트로 병목 분석, 담당 조회 구간 응답 시간 98% 단축',
     'skills.li4__backend': '<b>AI·업무 자동화</b> LLM·MCP를 활용한 지식 저장소 구축 및 반복 업무 자동화',
