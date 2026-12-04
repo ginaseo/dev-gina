@@ -94,7 +94,7 @@ var I18N = {
   en: {
     'header.avatar': 'G',
     'header.name': 'Jinha (Gina) Seo',
-    'header.tagline': 'Backend Developer | Work Automation Implementation · Measurement-Driven Performance Improvement',
+    'header.tagline': 'Backend Developer | Workflow Automation · Measurement-Driven Performance Improvement',
     'header.pitch': 'I\'m drawn to <strong>automating repetitive work so people can focus on what matters more</strong>.<br>I treat documentation and status-sharing as habits, aiming for <strong>a dev environment that\'s easy to work in together</strong>.',
     'nav.timeline': 'Timeline',
     'side.about': 'About',
@@ -112,8 +112,8 @@ var I18N = {
     'skills.li2': '<b>Event &amp; Concurrency Consistency</b> Applied Kafka Outbox + consumer idempotency. Wrote concurrency tests for stock deduction against the team-applied pessimistic locks + ordered IN locking, verified under 1,000 VU load — 0 inventory-invariant violations',
     'skills.li3': '<b>AI Leverage</b> Implemented LLM and MCP-based automation pipelines and an MCP server',
     'skills.li4': '<b>Public-Sector Operations</b> Public/research-institute backend development and operations, 4 systems',
-    'header.tagline__backend': 'Backend Developer | Event-Driven Asynchronous Processing Implementation · Measurement-Driven Performance Improvement',
-    'header.tagline__ai': 'AI Agent Engineer | LLM Automation Pipeline Implementation · Measurement-Driven Performance Improvement',
+    'header.tagline__backend': 'Backend Developer | Event-Driven Async Processing · Measurement-Driven Performance Improvement',
+    'header.tagline__ai': 'AI Agent Engineer | LLM Automation Pipelines · Measurement-Driven Performance Improvement',
     'header.pitch__backend': 'A <strong>backend developer</strong> who works toward shared goals and creates predictable outcomes.<br>With <strong>5 years of CAD experience</strong> and 1 year and 4 months of backend practice, I deliver work as planned.',
     'header.pitch__ai': 'Implemented an <strong>MCP server</strong> that summarizes Slack and Claude Code conversations to integrate with Obsidian.<br>Grounded in <strong>backend development capabilities</strong> accumulated over 1 year and 4 months of practical experience.',
     'skills.li3__backend': '<b>Performance Improvement</b> Analyzed bottlenecks via k6 load testing; reduced list query p95 from 1,455ms to 26ms (cache and replica 2 applied together)',
@@ -163,7 +163,7 @@ var I18N = {
     'careers.c1.date': 'May 2022 – Sep 2023',
     'careers.c1.meta': 'eGovFrame-based web service development and operations for public and research institutions',
     'careers.c1.li1': 'Developed data management features for public-sector business systems',
-    'careers.c1.li2': 'Implemented jsTree-based category management and improved the school-space feature',
+    'careers.c1.li2': 'Implemented jsTree-based category management and improved features for the school space creation program',
     'careers.c1.li3': 'Monitoring, bug fixes, and maintenance of a government-project operating system',
     'careers.c1.tech': '<b>Tech</b> Java · Spring · MyBatis · eGovFrame · MariaDB · JavaScript · JSP',
 
