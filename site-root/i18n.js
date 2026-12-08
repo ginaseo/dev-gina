@@ -69,7 +69,7 @@ var I18N = {
 
     'projects.p5.title': 'PassFlow | 자격증 필기 CBT 웹앱',
     'projects.p5.date': '2026.07 – 08',
-    'projects.p5.quote': '정보처리기사 필기 대비를 위해 개발하고 합격까지 이끌어낸 CBT 웹 애플리케이션',
+    'projects.p5.quote': '정보처리기사 필기 대비를 위해 개발하고 합격까지 이끌어낸 CBT 웹 서비스',
     'projects.p5.meta': '개인 프로젝트',
     'projects.p5.li1': '서버 기반 채점 구조 설계',
     'projects.p5.li2': '학습모드/시험모드 구현',
@@ -170,7 +170,7 @@ var I18N = {
 
     'projects.p5.title': 'PassFlow | Certification CBT Web App',
     'projects.p5.date': '2026.07 – 08',
-    'projects.p5.quote': 'A CBT web application built to prepare for the Engineer Information Processing written exam, which I passed',
+    'projects.p5.quote': 'A CBT web service built to prepare for the Engineer Information Processing written exam, which I passed',
     'projects.p5.meta': 'Personal project',
     'projects.p5.li1': 'Designed server-side grading',
     'projects.p5.li2': 'Implemented study and exam modes',

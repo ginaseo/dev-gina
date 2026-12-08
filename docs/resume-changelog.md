@@ -46,7 +46,7 @@ p5 PassFlow 추가 (master·ai만 노출)
 **변경 후**
 ```
 skills.note 삭제
-p5.quote: 정보처리기사 필기 대비를 위해 개발하고 합격까지 이끌어낸 CBT 웹 애플리케이션
+p5.quote: 정보처리기사 필기 대비를 위해 개발하고 합격까지 이끌어낸 CBT 웹 서비스
 p5: 서버 기반 채점 구조 설계 / 학습모드/시험모드 구현 / IndexedDB 기반 로컬 풀이 저장 및 백업/복원
 p5를 backend에도 노출 (3개 variant 모두)
 ```
