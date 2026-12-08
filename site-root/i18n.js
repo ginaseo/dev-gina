@@ -73,7 +73,7 @@ var I18N = {
     'projects.p5.meta': '개인 프로젝트',
     'projects.p5.li1': '서버 기반 채점 구조 설계',
     'projects.p5.li2': '학습모드/시험모드 구현',
-    'projects.p5.li3': '로컬 풀이 기록 저장',
+    'projects.p5.li3': 'IndexedDB 기반 로컬 풀이 저장 및 백업/복원',
     'projects.p5.tech': '<b>Tech</b> Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · IndexedDB · Render',
     'projects.p5.link': '<b>Link</b> <a href="https://github.com/ginaseo/passflow">GitHub</a>',
 
@@ -174,7 +174,7 @@ var I18N = {
     'projects.p5.meta': 'Personal project',
     'projects.p5.li1': 'Designed server-side grading',
     'projects.p5.li2': 'Implemented study and exam modes',
-    'projects.p5.li3': 'Stored attempt history locally',
+    'projects.p5.li3': 'Local attempt storage on IndexedDB with backup/restore',
     'projects.p5.tech': '<b>Tech</b> Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · IndexedDB · Render',
     'projects.p5.link': '<b>Link</b> <a href="https://github.com/ginaseo/passflow">GitHub</a>',
 
