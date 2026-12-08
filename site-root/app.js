@@ -44,7 +44,7 @@
     p1: { bullets: ['li1', 'li2'] },
     p3: { bullets: ['li1', 'li3', 'li4'] },
     p4: { bullets: ['li1', 'li2'] },
-    p5: { bullets: ['li1', 'li2'] },
+    p5: { bullets: ['li1', 'li2', 'li3'] },
   };
 
   var VARIANT_CONFIG = {
