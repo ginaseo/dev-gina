@@ -44,12 +44,13 @@
     p1: { bullets: ['li1', 'li2'] },
     p3: { bullets: ['li1', 'li3', 'li4'] },
     p4: { bullets: ['li1', 'li2'] },
+    p5: { bullets: ['li1', 'li2'] },
   };
 
   var VARIANT_CONFIG = {
-    master:  { projects: ['p3', 'p4', 'p1'], skills: ['li1', 'li2', 'li3', 'li4'] },
+    master:  { projects: ['p3', 'p4', 'p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
     backend: { projects: ['p3', 'p4', 'p1'], skills: ['li1', 'li2', 'li3', 'li4'] },
-    ai:      { projects: ['p1', 'p3', 'p4'], skills: ['li3', 'li2'] },
+    ai:      { projects: ['p1', 'p5', 'p3', 'p4'], skills: ['li1', 'li2', 'li3', 'li4'] },
   };
 
   function getVariant() {

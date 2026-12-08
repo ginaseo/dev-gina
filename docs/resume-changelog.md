@@ -1,5 +1,47 @@
 # CHANGELOG
 
+## 2026-12-08 — 핵심역량 variant별 재배치·포트폴리오 싱크, PassFlow 추가 (KO/EN)
+
+### 핵심역량 (skills.li1-li4, skills.*__backend, skills.*__ai, skills.note)
+
+**변경 전**
+```
+master·backend: 동일 문구 (도메인 구현 / 이벤트·동시성 / 성능 / AI·자동화), 괄호 부연 포함
+ai: li3__ai(흩어진 지식 정리) + li2 2개
+```
+
+**변경 후**
+```
+master(기본 키): 개발 2 : 자동화·AI 2
+backend: 개발 3 : AI 1
+ai: 자동화·AI 3 : 개발 1
+개조식 한 줄, 괄호 제거, 하단에 "상세 내용은 포트폴리오를 참고해 주세요." 추가
+```
+
+**변경 이유**
+variant 간 구분이 없었고 문구가 길었음. 포트폴리오(A4) 기준으로 사실관계 맞춤: Outbox·Kafka 전환, 결제 실패 재고 복구·중복 이벤트 1회 처리. 1,000 VU 동시성 테스트는 실행 주체가 불확실하고 포트폴리오에 없어 제외. replica 병행 사실은 "캐시·scale-out으로"로 표기. 화면에 안 나오던 `__master` 키 삭제.
+
+### 프로젝트 (projects.p3.li1/li4, projects.p5.*)
+
+**변경 전**
+```
+p3.li1: REST 호출을 Kafka 이벤트 발행 구조로 전환
+p3.li4: 결제 실패 보상 로직 구현
+PassFlow 없음
+```
+
+**변경 후**
+```
+p3.li1: REST 호출을 Outbox·Kafka 이벤트 발행으로 전환
+p3.li4: 결제 실패 재고 복구, 중복 이벤트 1회 처리
+p5 PassFlow 추가 (master·ai만 노출)
+```
+
+**변경 이유**
+포트폴리오 표현과 일치시키고, 포트폴리오에 있는 PassFlow를 이력서에도 반영. backend는 Java 중심이라 제외. `i18n.js` 버전 쿼리를 올림.
+
+---
+
 ## 2026-11-25 — p4 EN 문구를 KO에 맞춤 (EN)
 
 ### BookEcommerce (projects.p4.li1/li2)
