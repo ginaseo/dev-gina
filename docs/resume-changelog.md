@@ -1,5 +1,53 @@
 # CHANGELOG
 
+## 2026-12-11 — 조회 성능 문구 정정, DevTicket·PassFlow·KRX Brief 문구 교체 (KO/EN)
+
+### 핵심역량 (skills.li2-li4, skills.li2__backend, skills.li3__backend, skills.li4__ai)
+
+**변경 전**
+```
+캐시·scale-out으로 조회 p95 1,455ms → 26ms
+backend li3: 측정 기반 성능 개선 (k6 병목 분석)
+```
+
+**변경 후**
+```
+캐시·팀 서버 증설로 목록 조회 1.5초 → 0.03초
+backend li3: 조회 속도 개선 (부하 테스트 후)
+중복 이벤트 → 중복 메시지, AI 생성 코드 검증·통합
+```
+
+**변경 이유**
+비개발자도 읽을 수 있게 단위를 초로 바꿈. 서버 증설은 팀 작업이라 "팀"을 명시. 근거 수치는 list p95 1,455ms → 26ms(VU 100, 캐시와 replica 2 동시 적용) 그대로.
+
+### 프로젝트 (projects.p1.li3, p3.*, p4.li2, p5.*)
+
+**변경 후**
+```
+p1.li3 추가: KRX·OpenDART 데이터 기반 영업일 주식 브리핑 자동 생성
+p3: 조회 속도를 첫 줄로 이동, 결제 알림 전환 대상 명시
+p4.li2: 회원 모듈 및 주문 상태 전이 구현
+p5.quote: 합격까지 이끌어낸 → 합격까지 사용한
+p5: 코드는 공개, 문제 데이터는 비공개 저장소로 분리 / 학습 모드·시험 모드 구현, 서버에서 채점 / 풀이 기록 브라우저 저장 및 백업·복원
+```
+
+**변경 이유**
+사용자 요청. 앱 덕분에 합격했다는 근거가 없어 "사용한"으로 바꾸고, 채점 구조 대신 저장소 분리를 앞세움. EN careers.c1.li3의 "operating system"은 운영체제로 읽혀 "live systems"로 정정. `i18n.js` 버전 쿼리를 올림.
+
+### 상단 제목·BCIT 표기 (header.tagline*, education.e4/e5)
+
+**변경 후**
+```
+측정 기반 성능 개선 → 조회 속도 개선 (EN: Faster Queries, 3개 variant)
+BCIT: 2012.12 취득, 명지전문대학 연계 국제 과정 (공동·복수학위, 버나비 캠퍼스, 2009 – 2013 삭제)
+EN 명지전문대 학위명: Associate Degree of Engineering, Information Technology and Communication
+```
+
+**변경 이유**
+BCIT 졸업장(2012년 12월 수여, International: South Korea - Myongji College)과 명지전문대 영문 졸업증명서 표기에 맞춤.
+
+---
+
 ## 2026-12-08 — 핵심역량 variant별 재배치·포트폴리오 싱크, PassFlow 추가 (KO/EN)
 
 ### 핵심역량 (skills.li1-li4, skills.*__backend, skills.*__ai, skills.note)
