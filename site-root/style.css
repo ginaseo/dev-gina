@@ -362,5 +362,5 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   .entry-head .entry-period, ul.plain .edu-row .meta { grid-column: 1; grid-row: 1; margin-right: 0; text-align: left; white-space: nowrap; }
   .label-list { padding-left: 0; }
   .label-list li { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; }
-  .label-list b { position: static; width: auto; transform: none; text-align: left; margin: 0; padding: 0; white-space: nowrap; }
+  .label-list b { position: static; width: auto; transform: none; text-align: left; margin: 0; padding: 0; white-space: normal; }
 }
