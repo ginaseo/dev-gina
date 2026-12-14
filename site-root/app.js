@@ -3,10 +3,10 @@
     { id: 'about', color: 'var(--sky)' },
     { id: 'skills', color: 'var(--blue)', num: 1 },
     { id: 'stack', color: 'var(--green)', num: 2 },
-    { id: 'projects', color: 'var(--purple)', num: 3 },
+    { id: 'education', color: 'var(--gold)', num: 3 },
     { id: 'careers', color: 'var(--red)', num: 4 },
-    { id: 'oss', color: 'var(--teal)', num: 5 },
-    { id: 'education', color: 'var(--gold)', num: 6 },
+    { id: 'projects', color: 'var(--purple)', num: 5 },
+    { id: 'training', color: 'var(--gold)', num: 6 },
     { id: 'certs', color: 'var(--sky)', num: 7 },
     { id: 'etc', color: 'var(--orange)', num: 8 },
   ];

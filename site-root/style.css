@@ -85,6 +85,8 @@ section { margin-top: 88px; scroll-margin-top: 90px; }
 @media (min-width: 901px) {
   #skills { margin-top: 118.12px; }
 }
+.career-total { font-size: 13px; font-weight: 600; color: var(--sub); margin-left: auto; white-space: nowrap; }
+.tag-nondev { display: inline-block; font-size: 11px; font-weight: 600; line-height: 1; padding: 3px 7px; margin-left: 6px; border: 1px solid var(--line); border-radius: 999px; color: var(--sub); vertical-align: 1px; }
 .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
 .section-num {
   width: 30px; height: 30px; border-radius: 9px; color: #fff; flex-shrink: 0;
@@ -128,10 +130,10 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 #progress-fill { height: 100%; background: var(--filled-line); width: 0%; transition: width .1s linear; }
 #page-shell { position: relative; background: var(--bg); min-height: 100vh; }
 #bottom-spacer { min-height: 100vh; }
-#education h3 { display: inline; font-size: 13px; }
-#education > .section-body > ul.plain > li + li { margin-top: 8px; }
-#education li ul { list-style-type: disc; margin-top: 4px; }
-#education li ul li + li { margin-top: 4px; }
+#education h3, #training h3 { display: inline; font-size: 13px; }
+#education > .section-body > ul.plain > li + li, #training > .section-body > ul.plain > li + li { margin-top: 8px; }
+#education li ul, #training li ul { list-style-type: disc; margin-top: 4px; }
+#education li ul li + li, #training li ul li + li { margin-top: 4px; }
 #etc .entry ul { margin-top: 6px; }
 #certs h3 { display: inline; font-size: 13px; }
 #certs li + li { margin-top: 8px; }
@@ -139,6 +141,8 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 .edu-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .edu-row .meta { margin-top: 0; white-space: nowrap; flex-shrink: 0; margin-right: calc(-20px - 10ch); }
 .edu-desc { font-size: 12px; color: var(--sub); margin-top: 2px; }
+.edu-tech { font-size: 12px; color: var(--sub); margin-top: 6px; }
+.edu-tech b { color: var(--ink); margin-right: 6px; }
 
 .label-list { list-style: none; padding-left: 18px; margin: 10px 0 0; font-size: 13px; line-height: 1.8; }
 .label-list li { position: relative; }
@@ -160,7 +164,7 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 #projects .section-num { background: var(--purple); }
 #careers .section-num { background: var(--red); }
 #oss .section-num { background: var(--teal); }
-#education .section-num { background: var(--gold); }
+#education .section-num, #training .section-num { background: var(--gold); }
 #certs .section-num { background: var(--sky); }
 #etc .section-num { background: var(--orange); }
 
@@ -320,8 +324,43 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   .pr-etc .pr-entry { margin-top: 14px; }
   .pr-etc ul { font-size: 10.5pt; line-height: 1.5; margin-top: 6px; padding-left: 17px; }
   .pr-etc li + li { margin-top: 4px; }
+
+  /* Timeline layout: period in a fixed left column so the whole history reads top to bottom. */
+  .pr-entry, .pr-plain > li { display: grid; grid-template-columns: 160px 1fr; column-gap: 14px; }
+  .pr-entry-head, .pr-plain .edu-row { display: contents; }
+  .pr-entry > *, .pr-plain > li > * { grid-column: 2; }
+  .pr-entry-head > *, .pr-plain .edu-row > * { grid-column: 2; grid-row: 1; }
+  .pr-entry-head .pr-entry-period, .pr-plain .edu-row .meta {
+    grid-column: 1; grid-row: 1; white-space: nowrap; text-align: left; color: oklch(20% 0.01 80);
+  }
+
+  /* Label lists share the timeline's left column so their content lines up with entry titles. */
+  .pr-label-list li { display: grid; grid-template-columns: 160px 1fr; column-gap: 14px; }
+  .pr-label-list b { width: auto; text-align: left; padding-right: 0; }
+  #print-resume .pr-link { display: none; }
+  #print-resume .edu-tech { font-size: 10pt; margin-top: 4px; color: oklch(20% 0.01 80); }
+  #print-resume .pr-h2-split { display: flex; justify-content: space-between; align-items: baseline; }
+  #print-resume .career-total { font-size: 11pt; font-weight: 600; color: oklch(20% 0.01 80); margin-left: auto; }
+  #print-resume .tag-nondev { font-size: 8.5pt; padding: 2px 6px; border-color: oklch(70% 0.01 80); color: oklch(35% 0.01 80); }
+  /* Number projects and separate them with a rule. */
+  #print-projects { counter-reset: pr-project; }
+  #print-projects .pr-entry { counter-increment: pr-project; }
+  #print-projects .pr-entry + .pr-entry { border-top: 1px solid oklch(85% 0.01 80); padding-top: 18px; }
+  #print-projects .pr-entry h3::before { content: counter(pr-project) ". "; }
 }
 
 @media (max-width: 900px) {
   #side-nav { display: none; }
+}
+
+/* Desktop: period in a fixed left column, same as the print layout. */
+@media screen and (min-width: 720px) {
+  .entry, ul.plain > li { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; }
+  .entry-head, ul.plain .edu-row { display: contents; }
+  .entry > *, ul.plain > li > * { grid-column: 2; }
+  .entry-head > *, ul.plain .edu-row > * { grid-column: 2; grid-row: 1; }
+  .entry-head .entry-period, ul.plain .edu-row .meta { grid-column: 1; grid-row: 1; margin-right: 0; text-align: left; white-space: nowrap; }
+  .label-list { padding-left: 0; }
+  .label-list li { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; }
+  .label-list b { position: static; width: auto; transform: none; text-align: left; margin: 0; padding: 0; white-space: nowrap; }
 }

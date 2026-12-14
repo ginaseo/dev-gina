@@ -75,13 +75,18 @@
       </div>
     </section>
 
-    <section id="projects">
-      <div class="section-head"><span class="section-num">3</span><h2 data-i18n="side.projects"></h2></div>
-      <div class="section-body" id="projects-list"></div>
+    <section id="education">
+      <div class="section-head"><span class="section-num">3</span><h2 data-i18n="side.education"></h2></div>
+      <div class="section-body">
+        <ul class="plain">
+          <li data-i18n="education.e2"></li>
+          <li data-i18n="education.e4"></li>
+        </ul>
+      </div>
     </section>
 
     <section id="careers">
-      <div class="section-head"><span class="section-num">4</span><h2 data-i18n="side.careers"></h2></div>
+      <div class="section-head"><span class="section-num">4</span><h2 data-i18n="side.careers"></h2><span class="career-total" data-i18n="careers.total"></span></div>
       <div class="section-body">
         <div class="entry">
           <div class="entry-head">
@@ -96,31 +101,41 @@
           </ul>
           <div class="tech" data-i18n="careers.c1.tech"></div>
         </div>
-      </div>
-    </section>
-
-    <section id="oss">
-      <div class="section-head"><span class="section-num">5</span><h2 data-i18n="side.oss"></h2></div>
-      <div class="section-body">
         <div class="entry">
           <div class="entry-head">
-            <h3 data-i18n="oss.c1.title"></h3>
-            <span class="entry-period" data-i18n="oss.c1.meta"></span>
+            <h3 data-i18n="etc.c1.title"></h3>
+            <span class="entry-period" data-i18n="etc.c1.date"></span>
           </div>
-          <ul><li data-i18n="oss.c1.li1"></li><li data-i18n="oss.c1.li2"></li></ul>
+          <div class="meta" data-i18n="etc.c1.meta"></div>
+          <ul>
+            <li data-i18n="etc.c1.li1"></li>
+            <li data-i18n="etc.c1.li2"></li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <h3 data-i18n="etc.c2.title"></h3>
+            <span class="entry-period" data-i18n="etc.c2.date"></span>
+          </div>
+          <div class="meta" data-i18n="etc.c2.meta"></div>
+          <ul>
+            <li data-i18n="etc.c2.li1"></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="education">
-      <div class="section-head"><span class="section-num">6</span><h2 data-i18n="side.education"></h2></div>
+    <section id="projects">
+      <div class="section-head"><span class="section-num">5</span><h2 data-i18n="side.projects"></h2></div>
+      <div class="section-body" id="projects-list"></div>
+    </section>
+
+    <section id="training">
+      <div class="section-head"><span class="section-num">6</span><h2 data-i18n="side.training"></h2></div>
       <div class="section-body">
         <ul class="plain">
           <li data-i18n="education.e1"></li>
-          <li data-i18n="education.e2"></li>
           <li data-i18n="education.e3"></li>
-          <li data-i18n="education.e4"></li>
-          <li data-i18n="education.e5"></li>
         </ul>
       </div>
     </section>
@@ -140,12 +155,11 @@
       <div class="section-body">
         <div class="entry">
           <div class="entry-head">
-            <h3 data-i18n="etc.c1.title"></h3>
-            <span class="entry-period" data-i18n="etc.c1.meta"></span>
+            <h3 data-i18n="etc.c3.title"></h3>
+            <span class="entry-period" data-i18n="etc.c3.date"></span>
           </div>
           <ul>
-            <li data-i18n="etc.c1.li1"></li>
-            <li data-i18n="etc.c1.li2"></li>
+            <li data-i18n="etc.c3.li1"></li>
           </ul>
         </div>
       </div>
@@ -180,12 +194,16 @@
     </ul>
   </section>
 
-  <section class="pr-section pr-section-flow" id="print-projects">
-    <h2 data-i18n="side.projects"></h2>
+  <section class="pr-section pr-section-flow">
+    <h2 data-i18n="side.education"></h2>
+    <ul class="pr-plain">
+      <li data-i18n="education.e2"></li>
+      <li data-i18n="education.e4"></li>
+    </ul>
   </section>
 
   <section class="pr-section">
-    <h2 data-i18n="side.careers"></h2>
+    <h2 class="pr-h2-split"><span data-i18n="side.careers"></span><span class="career-total" data-i18n="careers.total"></span></h2>
     <div class="pr-entry">
       <div class="pr-entry-head">
         <h3 data-i18n="careers.c1.title"></h3>
@@ -199,27 +217,38 @@
       </ul>
       <div class="pr-tech" data-i18n="careers.c1.tech"></div>
     </div>
-  </section>
-
-  <section class="pr-section pr-oss">
-    <h2 data-i18n="side.oss"></h2>
     <div class="pr-entry">
       <div class="pr-entry-head">
-        <h3 data-i18n="oss.c1.title"></h3>
-        <span class="pr-entry-period" data-i18n="oss.c1.meta"></span>
+        <h3 data-i18n="etc.c1.title"></h3>
+        <span class="pr-entry-period" data-i18n="etc.c1.date"></span>
       </div>
-      <ul><li data-i18n="oss.c1.li1"></li><li data-i18n="oss.c1.li2"></li></ul>
+      <div class="pr-meta" data-i18n="etc.c1.meta"></div>
+      <ul>
+        <li data-i18n="etc.c1.li1"></li>
+        <li data-i18n="etc.c1.li2"></li>
+      </ul>
+    </div>
+    <div class="pr-entry">
+      <div class="pr-entry-head">
+        <h3 data-i18n="etc.c2.title"></h3>
+        <span class="pr-entry-period" data-i18n="etc.c2.date"></span>
+      </div>
+      <div class="pr-meta" data-i18n="etc.c2.meta"></div>
+      <ul>
+        <li data-i18n="etc.c2.li1"></li>
+      </ul>
     </div>
   </section>
 
+  <section class="pr-section pr-section-flow" id="print-projects">
+    <h2 data-i18n="side.projects"></h2>
+  </section>
+
   <section class="pr-section pr-section-flow">
-    <h2 data-i18n="side.education"></h2>
+    <h2 data-i18n="side.training"></h2>
     <ul class="pr-plain">
       <li data-i18n="education.e1"></li>
-      <li data-i18n="education.e2"></li>
       <li data-i18n="education.e3"></li>
-      <li data-i18n="education.e4"></li>
-      <li data-i18n="education.e5"></li>
     </ul>
   </section>
 
@@ -235,12 +264,11 @@
     <h2 data-i18n="side.etc"></h2>
     <div class="pr-entry">
       <div class="pr-entry-head">
-        <h3 data-i18n="etc.c1.title"></h3>
-        <span class="pr-entry-period" data-i18n="etc.c1.meta"></span>
+        <h3 data-i18n="etc.c3.title"></h3>
+        <span class="pr-entry-period" data-i18n="etc.c3.date"></span>
       </div>
       <ul>
-        <li data-i18n="etc.c1.li1"></li>
-        <li data-i18n="etc.c1.li2"></li>
+        <li data-i18n="etc.c3.li1"></li>
       </ul>
     </div>
   </section>
