@@ -87,6 +87,7 @@ section { margin-top: 88px; scroll-margin-top: 90px; }
 }
 .career-total { font-size: 13px; font-weight: 600; color: var(--sub); margin-left: auto; white-space: nowrap; }
 .tag-nondev { display: inline-block; font-size: 11px; font-weight: 600; line-height: 1; padding: 3px 7px; margin-left: 6px; border: 1px solid var(--line); border-radius: 999px; color: var(--sub); vertical-align: 1px; }
+.tag-nondev:not(.tag-proj), .tag-personal { background: rgba(128, 128, 128, 0.14); border-color: transparent; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
 .section-num {
   width: 30px; height: 30px; border-radius: 9px; color: #fff; flex-shrink: 0;
@@ -97,7 +98,8 @@ h2 {
 }
 h3 { font-size: 14px; font-weight: 700; margin: 0; }
 .meta { font-size: 12px; color: var(--sub); margin-top: 2px; }
-.career-scope { color: var(--ink); font-weight: 600; margin-top: 6px; }
+.career-scope { color: var(--ink); font-weight: 600; margin-top: 14px; }
+.career-scope + ul { margin-top: 2px; }
 .entry { margin-top: 22px; }
 .entry:first-child { margin-top: 0; }
 .entry-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
@@ -281,6 +283,8 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   .pr-entry-period { font-size: 10.5pt; color: oklch(45% 0.01 80); white-space: nowrap; flex-shrink: 0; }
   .pr-quote { font-size: 10pt; font-style: italic; color: oklch(38% 0.01 80); margin: 4px 0 0; }
   .pr-meta { font-size: 10.5pt; margin-top: 3px; }
+  .pr-meta.career-scope { margin-top: 9px; }
+  .pr-meta.career-scope + ul { margin-top: 1px; }
   .pr-subhead { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin-top: 9px; color: oklch(45% 0.01 80); }
   .pr-section-flow .pr-entry ul { margin-left: 12px; }
   .pr-entry ul { font-size: 10.5pt; line-height: 1.4; margin: 6px 0 0; padding-left: 16px; }
@@ -343,6 +347,7 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   #print-resume .pr-h2-split { display: flex; justify-content: space-between; align-items: baseline; }
   #print-resume .career-total { font-size: 11pt; font-weight: 600; color: oklch(20% 0.01 80); margin-left: auto; }
   #print-resume .tag-nondev { font-size: 8.5pt; padding: 2px 6px; border-color: oklch(70% 0.01 80); color: oklch(35% 0.01 80); }
+  #print-resume .tag-nondev:not(.tag-proj), #print-resume .tag-personal { border-color: transparent; background: oklch(93% 0 0); }
   /* Number projects and separate them with a rule. */
   #print-projects { counter-reset: pr-project; }
   #print-projects .pr-entry { counter-increment: pr-project; }
@@ -356,6 +361,7 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 
 /* Desktop: period in a fixed left column, same as the print layout. */
 @media screen and (min-width: 720px) {
+  .section-body { max-width: 700px; }
   .entry, ul.plain > li { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; }
   .entry-head, ul.plain .edu-row { display: contents; }
   .entry > *, ul.plain > li > * { grid-column: 2; }
