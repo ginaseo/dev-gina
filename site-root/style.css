@@ -371,3 +371,27 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   .label-list li { display: grid; grid-template-columns: 150px 1fr; column-gap: 16px; }
   .label-list b { position: static; width: auto; transform: none; text-align: left; margin: 0; padding: 0; white-space: normal; }
 }
+
+/* Print: tightened type and spacing so the resume fits on 2 A4 pages. */
+@media print {
+  @page { margin: 13mm 14mm; }
+  .pr-header h1 { font-size: 40px; margin-top: -34px; }
+  .pr-role { font-size: 12pt; margin-top: 4px; }
+  .pr-contact { font-size: 10pt; margin-top: 6px; }
+  .pr-summary { font-size: 10.5pt; margin-top: 10px; }
+  .pr-section { margin-top: 14px; }
+  .pr-section h2 { font-size: 17px; margin-bottom: 8px; padding-bottom: 4px; }
+  .pr-label-list li { font-size: 10pt; line-height: 1.4; margin-top: 3px; }
+  .pr-entry { margin-top: 10px; }
+  .pr-entry h3, .pr-plain h3 { font-size: 10.5pt; }
+  .pr-entry-period, .pr-meta, .pr-plain .edu-row .meta, .pr-plain .edu-desc { font-size: 9.5pt; }
+  .pr-quote { font-size: 9pt; margin-top: 2px; }
+  .pr-entry ul, .pr-plain li ul li { font-size: 9.5pt; line-height: 1.35; margin-top: 4px; }
+  .pr-entry li + li, .pr-plain li ul li + li { margin-top: 2px; }
+  .pr-tech { font-size: 9pt; margin-top: 5px; }
+  #print-resume .edu-tech { font-size: 9pt; }
+  .pr-plain li { font-size: 10pt; line-height: 1.4; }
+  .pr-plain > li { margin-top: 8px; }
+  #print-projects .pr-entry + .pr-entry { padding-top: 10px; }
+  #print-resume .career-total { font-size: 10pt; }
+}
