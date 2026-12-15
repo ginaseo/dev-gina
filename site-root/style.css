@@ -97,6 +97,7 @@ h2 {
 }
 h3 { font-size: 14px; font-weight: 700; margin: 0; }
 .meta { font-size: 12px; color: var(--sub); margin-top: 2px; }
+.career-scope { color: var(--ink); font-weight: 600; margin-top: 6px; }
 .entry { margin-top: 22px; }
 .entry:first-child { margin-top: 0; }
 .entry-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
