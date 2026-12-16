@@ -41,8 +41,8 @@
 
   // Every id used in VARIANT_CONFIG[*].projects below must have a matching entry here (renderResume throws otherwise).
   var PROJECT_META = {
-    p1: { bullets: ['li1', 'li2', 'li3'] },
-    p3: { bullets: ['li3', 'li2', 'li1', 'li4', 'li5'] },
+    p1: { bullets: ['li1', 'li4', 'li5', 'li2', 'li3'] },
+    p3: { bullets: ['li3', 'li2', 'li1', 'li4', 'li6', 'li7', 'li5'] },
     p4: { bullets: ['li1', 'li2', 'li3'] },
     p5: { bullets: ['li1', 'li2', 'li3'] },
   };
