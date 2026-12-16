@@ -41,10 +41,10 @@
 
   // Every id used in VARIANT_CONFIG[*].projects below must have a matching entry here (renderResume throws otherwise).
   var PROJECT_META = {
-    p1: { bullets: ['li1', 'li3'] },
-    p3: { bullets: ['li3', 'li4', 'li6'] },
-    p4: { bullets: ['li1', 'li2'] },
-    p5: { bullets: ['li2'] },
+    p1: { bullets: ['li1', 'li2'], groups: true },
+    p3: { bullets: ['li1', 'li2', 'li3'] },
+    p4: { bullets: ['li1', 'li2', 'li3', 'li4'] },
+    p5: { bullets: ['li1', 'li2', 'li3'] },
   };
 
   var VARIANT_CONFIG = {
@@ -104,7 +104,7 @@
     wrap.appendChild(dEl('div', isPrint ? 'pr-meta' : 'meta', 'projects.' + id + '.meta'));
     wrap.appendChild(dEl('p', isPrint ? 'pr-quote' : 'quote', 'projects.' + id + '.quote'));
 
-    var ul = document.createElement('ul');
+    var ul = dEl('ul', PROJECT_META[id].groups ? 'career-groups' : null);
     PROJECT_META[id].bullets.forEach(function (bulletKey) {
       ul.appendChild(dEl('li', null, 'projects.' + id + '.' + bulletKey));
     });
