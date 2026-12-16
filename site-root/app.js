@@ -41,10 +41,10 @@
 
   // Every id used in VARIANT_CONFIG[*].projects below must have a matching entry here (renderResume throws otherwise).
   var PROJECT_META = {
-    p1: { bullets: ['li1', 'li4', 'li5', 'li2', 'li3'] },
-    p3: { bullets: ['li3', 'li2', 'li1', 'li4', 'li6', 'li7', 'li5'] },
-    p4: { bullets: ['li1', 'li2', 'li3'] },
-    p5: { bullets: ['li1', 'li2', 'li3'] },
+    p1: { bullets: ['li1', 'li3'] },
+    p3: { bullets: ['li3', 'li4', 'li6'] },
+    p4: { bullets: ['li1', 'li2'] },
+    p5: { bullets: ['li2'] },
   };
 
   var VARIANT_CONFIG = {
@@ -62,6 +62,28 @@
   }
 
   var variant = getVariant();
+
+  // AI variant: education goes below projects. Done here because the HTML shell is shared by all variants.
+  function moveEducationBelowProjects() {
+    document.getElementById('projects').after(document.getElementById('education'));
+    document.getElementById('print-projects').after(
+      document.querySelector('#print-resume [data-i18n="side.education"]').closest('section')
+    );
+
+    var ids = NAV_ORDER.map(function (entry) { return entry.id; });
+    var education = NAV_ORDER.splice(ids.indexOf('education'), 1)[0];
+    NAV_ORDER.splice(ids.indexOf('projects'), 0, education);
+
+    NAV_ORDER.forEach(function (entry, i) {
+      var btn = sideNav.querySelector('[data-target="' + entry.id + '"]');
+      sideNav.appendChild(btn);
+      if (!entry.num) return;
+      entry.num = i;
+      btn.querySelector('.nav-num').textContent = i;
+      document.querySelector('#' + entry.id + ' .section-num').textContent = i;
+    });
+  }
+  if (variant === 'ai') moveEducationBelowProjects();
 
   function dEl(tag, cls, i18nKey) {
     var el = document.createElement(tag);

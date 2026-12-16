@@ -98,8 +98,13 @@ h2 {
 }
 h3 { font-size: 14px; font-weight: 700; margin: 0; }
 .meta { font-size: 12px; color: var(--sub); margin-top: 2px; }
-.career-scope { color: var(--ink); font-weight: 600; margin-top: 14px; }
-.career-scope + ul { margin-top: 2px; }
+/* Work groups within one job. */
+.career-groups { list-style: none; padding-left: 0; margin-top: 16px; }
+.career-groups > li + li { margin-top: 16px; }
+.career-groups > li > b { font-size: 13px; line-height: 1.5; word-break: keep-all; }
+#careers .entry .career-groups li ul { font-size: 12.5px; list-style-type: disc; margin-top: 4px; padding-left: 18px; line-height: 1.7; }
+#careers .entry .career-groups li ul li + li { margin-top: 3px; }
+#careers .career-groups + .tech { margin-top: 16px; }
 .entry { margin-top: 22px; }
 .entry:first-child { margin-top: 0; }
 .entry-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
@@ -137,7 +142,6 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 #education > .section-body > ul.plain > li + li, #training > .section-body > ul.plain > li + li { margin-top: 8px; }
 #education li ul, #training li ul { list-style-type: disc; margin-top: 4px; }
 #education li ul li + li, #training li ul li + li { margin-top: 4px; }
-#etc .entry ul { margin-top: 6px; }
 #certs h3 { display: inline; font-size: 13px; }
 #certs li + li { margin-top: 8px; }
 
@@ -283,8 +287,12 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   .pr-entry-period { font-size: 10.5pt; color: oklch(45% 0.01 80); white-space: nowrap; flex-shrink: 0; }
   .pr-quote { font-size: 10pt; font-style: italic; color: oklch(38% 0.01 80); margin: 4px 0 0; }
   .pr-meta { font-size: 10.5pt; margin-top: 3px; }
-  .pr-meta.career-scope { margin-top: 9px; }
-  .pr-meta.career-scope + ul { margin-top: 1px; }
+  #print-resume .career-groups { padding-left: 0; margin-top: 8px; }
+  #print-resume .career-groups > li { break-inside: avoid; page-break-inside: avoid; }
+  #print-resume .career-groups > li + li { margin-top: 10px; }
+  #print-resume .career-groups > li > b { font-size: 10pt; line-height: 1.35; }
+  #print-resume .career-groups li ul { font-size: 9pt; list-style-type: disc; margin-top: 3px; padding-left: 14px; }
+  #print-resume .career-groups li ul li + li { margin-top: 1px; }
   .pr-subhead { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin-top: 9px; color: oklch(45% 0.01 80); }
   .pr-section-flow .pr-entry ul { margin-left: 12px; }
   .pr-entry ul { font-size: 10.5pt; line-height: 1.4; margin: 6px 0 0; padding-left: 16px; }
@@ -342,7 +350,10 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   /* Label lists share the timeline's left column so their content lines up with entry titles. */
   .pr-label-list li { display: grid; grid-template-columns: 160px 1fr; column-gap: 14px; }
   .pr-label-list b { width: auto; text-align: left; padding-right: 0; }
-  #print-resume .pr-link { display: none; }
+  /* Links sit under the period in the left column, so they add no height. */
+  #print-resume .pr-link { display: block; grid-column: 1; grid-row: 2 / span 3; font-size: 8.5pt; margin-top: 3px; }
+  #print-resume .pr-link b { display: none; }
+  #print-resume .pr-link a { text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
   #print-resume .edu-tech { font-size: 10pt; margin-top: 4px; color: oklch(20% 0.01 80); }
   #print-resume .pr-h2-split { display: flex; justify-content: space-between; align-items: baseline; }
   #print-resume .career-total { font-size: 11pt; font-weight: 600; color: oklch(20% 0.01 80); margin-left: auto; }
@@ -374,25 +385,27 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 
 /* Print: tightened type and spacing so the resume fits on 2 A4 pages. */
 @media print {
-  @page { margin: 13mm 14mm; }
+  @page { margin: 11mm 14mm; }
   .pr-header h1 { font-size: 40px; margin-top: -34px; }
   .pr-role { font-size: 12pt; margin-top: 4px; }
   .pr-contact { font-size: 10pt; margin-top: 6px; }
   .pr-summary { font-size: 10.5pt; margin-top: 10px; }
-  .pr-section { margin-top: 14px; }
-  .pr-section h2 { font-size: 17px; margin-bottom: 8px; padding-bottom: 4px; }
+  .pr-section { margin-top: 11px; }
+  .pr-section h2 { font-size: 17px; margin-bottom: 6px; padding-bottom: 4px; }
   .pr-label-list li { font-size: 10pt; line-height: 1.4; margin-top: 3px; }
-  .pr-entry { margin-top: 10px; }
+  .pr-entry { margin-top: 8px; }
   .pr-entry h3, .pr-plain h3 { font-size: 10.5pt; }
   .pr-entry-period, .pr-meta, .pr-plain .edu-row .meta, .pr-plain .edu-desc { font-size: 9.5pt; }
   .pr-quote { font-size: 9pt; margin-top: 2px; }
   .pr-entry ul, .pr-plain li ul li { font-size: 9.5pt; line-height: 1.35; margin-top: 4px; }
   .pr-entry li + li, .pr-plain li ul li + li { margin-top: 2px; }
+  .pr-plain li ul li:first-child { margin-top: 0; }
   .pr-tech { font-size: 9pt; margin-top: 5px; }
   #print-resume .edu-tech { font-size: 9pt; }
   .pr-plain li { font-size: 10pt; line-height: 1.4; }
-  .pr-plain > li { margin-top: 8px; }
-  #print-projects .pr-entry + .pr-entry { padding-top: 10px; }
+  .pr-plain > li { margin-top: 6px; }
+  #print-projects .pr-entry { break-inside: avoid; page-break-inside: avoid; }
+  #print-projects .pr-entry + .pr-entry { padding-top: 8px; }
   #print-resume .career-total { font-size: 10pt; }
 }
 
