@@ -37,7 +37,7 @@ var I18N = {
     'header.taglineBackendLink': '백엔드 개발자',
     'header.taglineAiLink': 'AI를 활용한 업무 자동화',
     'stack.li1': '<b>Java 21 / Spring Boot</b> REST API·Kafka·도메인 상태 전이 구현',
-    'stack.li2': '<b>PostgreSQL / MariaDB</b> MariaDB 실무 쿼리·배포, PostgreSQL 팀 프로젝트 적용',
+    'stack.li2': '<b>PostgreSQL / MariaDB</b> MariaDB 실무 쿼리·운영 DB 반영, PostgreSQL 팀 프로젝트 2건 적용',
     'stack.li4': '<b>LLM API / MCP</b> LLM 생성 코드를 직접 검토해 개인 프로젝트에 통합',
 
     'projects.p1.title': 'Hermes Knowledge Engine · KRX Brief | 개인 지식·데이터 자동화 <span class="tag-nondev tag-proj tag-personal">개인 프로젝트</span>',
@@ -67,7 +67,7 @@ var I18N = {
     'projects.p4.meta': 'Backend · PO · 6명으로 시작해 최종 3명 · MSA 5개 서비스',
     'projects.p4.li1': 'PO로 우선순위 지정, 유저 스토리 36개 중 32개 기한 내 구현',
     'projects.p4.li2': '이탈 팀원의 회원 모듈 인수, 회원가입·로그인·토큰 블랙리스트 구현',
-    'projects.p4.li3': '주문 상태 7가지 전이 구현, 상태 변경 시 Kafka 이벤트 발행',
+    'projects.p4.li3': '주문 상태 7가지 전이 구현, 재고·결제는 REST 동기 호출로 단순화하고 구매 확정만 Kafka로 정산 서비스에 전달',
     'projects.p4.tech': '<b>Tech</b> Java 21 · Spring Boot · Spring Cloud Gateway · JWT · Kafka · PostgreSQL',
     'projects.p4.link': '<b>Link</b> <a href="https://github.com/prgrms-be-adv-devcourse/beadv5_5_404_Not_Found_BE/pulls?q=is%3Apr+is%3Aclosed">GitHub PR</a>',
 
@@ -83,11 +83,10 @@ var I18N = {
 
     'careers.c1.title': '리얼인벤션 | Backend Developer',
     'careers.c1.date': '2022.05 – 2023.09',
-    'careers.c1.meta': '공공·교육기관 웹 서비스를 구축·운영하는 IT회사',
+    'careers.c1.meta': '교육 분야 웹 서비스를 구축·운영하는 IT회사',
     'careers.c1.scope': 'eGovFrame 기반 웹 서비스 4개 개발·운영 (신규 구축 2, 운영·개선 2)',
-    'careers.c1.li1': '검색 조건·알림창 처리 공통화, 다중 시스템 적용으로 중복 구현 감소',
+    'careers.c1.li1': '검색 조건을 공통 모듈로 확장해 2개 시스템에서 재사용',
     'careers.c1.li2': 'XSS 필터의 특수문자(·) 검색 오류 파악, 커스텀 Defender 적용으로 해당 문자만 복원 처리',
-    'careers.c1.li3': '공통 쿼리 기반 일별·월별 PV·UV 집계, 통계 그래프·엑셀 다운로드 구현',
     'careers.c1.tech': '<b>Tech</b> Java · Spring MVC · MyBatis · eGovFrame · MariaDB · JavaScript · JSP · Apache POI',
 
     'education.e1': '<div class="edu-row"><h3>프로그래머스 데브코스</h3><span class="meta">2026.03 – 2026.05</span></div><div class="edu-desc">K-Digital Training 백엔드 단기심화 5기</div><ul><li>Spring Boot·MSA·Kafka 기반 팀 프로젝트 2회 (BookEcommerce, DevTicket)</li><li>세미 프로젝트 우수 프로젝트 선정, 최종 프로젝트 동료 평가 5명 전원 4개 항목 최고점</li><li>질문왕 수상</li></ul><div class="edu-tech"><b>Tech</b> Java · Spring Boot · REST API · k6 · PostgreSQL · Amazon EC2 · Kafka</div>',
@@ -146,7 +145,7 @@ var I18N = {
     'header.taglineBackendLink': 'Backend Developer',
     'header.taglineAiLink': 'AI-Driven Work Automation',
     'stack.li1': '<b>Java 21 / Spring Boot</b> Built REST APIs, Kafka messaging, and domain state transitions',
-    'stack.li2': '<b>PostgreSQL / MariaDB</b> MariaDB queries and releases at work; PostgreSQL in team projects',
+    'stack.li2': '<b>PostgreSQL / MariaDB</b> MariaDB queries and production DB updates at work; PostgreSQL in 2 team projects',
     'stack.li4': '<b>LLM API / MCP</b> Reviewed LLM-generated code myself and integrated it into personal projects',
 
     'projects.p1.title': 'Hermes Knowledge Engine · KRX Brief | Personal Knowledge & Data Automation <span class="tag-nondev tag-proj tag-personal">Personal</span>',
@@ -176,7 +175,7 @@ var I18N = {
     'projects.p4.meta': 'Backend · PO · Team of 6, finished with 3 · MSA, 5 services',
     'projects.p4.li1': 'Set priorities as PO; delivered 32 of 36 user stories on time',
     'projects.p4.li2': 'Took over the member module; sign-up, login and token blacklist',
-    'projects.p4.li3': '7 order state transitions, Kafka events on state change',
+    'projects.p4.li3': '7 order state transitions; stock and payment kept as synchronous REST calls, with only purchase confirmation sent to settlement via Kafka',
     'projects.p4.tech': '<b>Tech</b> Java 21 · Spring Boot · Spring Cloud Gateway · JWT · Kafka · PostgreSQL',
     'projects.p4.link': '<b>Link</b> <a href="https://github.com/prgrms-be-adv-devcourse/beadv5_5_404_Not_Found_BE/pulls?q=is%3Apr+is%3Aclosed">GitHub PR</a>',
 
@@ -192,11 +191,10 @@ var I18N = {
 
     'careers.c1.title': 'RealInvention | Backend Developer',
     'careers.c1.date': '2022.05 – 2023.09',
-    'careers.c1.meta': 'IT company building and operating web services for public and educational institutions',
+    'careers.c1.meta': 'IT company building and operating web services in education',
     'careers.c1.scope': 'Developed and operated 4 eGovFrame-based web services (2 new builds, 2 operations and improvements)',
-    'careers.c1.li1': 'Consolidated search-condition and alert handling into shared code used across systems, which cut duplicate code',
+    'careers.c1.li1': 'Extended search conditions into a shared module reused by 2 systems',
     'careers.c1.li2': 'Identified a search error for a special character (·) caused by the XSS filter; applied a custom Defender that restores only that character',
-    'careers.c1.li3': 'Built daily and monthly PV/UV aggregation on shared queries, with statistics charts and Excel export',
     'careers.c1.tech': '<b>Tech</b> Java · Spring MVC · MyBatis · eGovFrame · MariaDB · JavaScript · JSP · Apache POI',
 
     'education.e1': '<div class="edu-row"><h3>Programmers Devcourse</h3><span class="meta">2026.03 – 2026.05</span></div><div class="edu-desc">K-Digital Training Backend Advanced Track, Cohort 5</div><ul><li>Two team projects on Spring Boot, MSA and Kafka (BookEcommerce, DevTicket)</li><li>Mid-term project selected as an outstanding project; top score from all 5 peers in all 4 categories on the final project</li><li>Most Inquisitive award</li></ul><div class="edu-tech"><b>Tech</b> Java · Spring Boot · REST API · k6 · PostgreSQL · Amazon EC2 · Kafka</div>',
