@@ -43,7 +43,7 @@
   var PROJECT_META = {
     p1: { bullets: ['li1', 'li2'], groups: true },
     p3: { bullets: ['li1', 'li2', 'li3'] },
-    p4: { bullets: ['li1', 'li2', 'li3', 'li4'] },
+    p4: { bullets: ['li1', 'li2', 'li3'] },
     p5: { bullets: ['li1', 'li2', 'li3'] },
   };
 

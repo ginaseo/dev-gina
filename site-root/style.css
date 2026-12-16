@@ -434,3 +434,35 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 @media print {
   .pr-quote { line-height: 1.35; }
 }
+
+/* Print: 2-page fit. Education and certificate descriptions share the title row; grouped work items sit closer. */
+@media print {
+  #print-resume .pr-plain > li { grid-template-columns: 160px auto 1fr; margin-top: 4px; }
+  #print-resume .pr-plain > li > * { grid-column: 2 / -1; }
+  #print-resume .pr-plain .edu-row h3 { grid-column: 2; }
+  #print-resume .pr-plain .edu-row .meta { grid-column: 1; }
+  #print-resume .pr-plain > li > .edu-desc { grid-column: 3; grid-row: 1; align-self: baseline; margin-top: 0; }
+  #print-resume .pr-plain > li { align-items: baseline; }
+  #print-resume .pr-plain li ul, #print-resume .edu-tech { margin-top: 2px; }
+  #print-resume .pr-entry .career-groups { margin-top: 4px; }
+  #print-resume .career-groups > li + li { margin-top: 5px; }
+  #print-resume .career-groups li ul { margin-top: 1px; line-height: 1.3; }
+  #print-resume .career-groups li ul li + li { margin-top: 0; }
+  #print-resume .pr-section { margin-top: 7px; }
+  #print-resume .pr-label-list li { margin-top: 0; }
+  #print-resume .pr-quote { break-after: avoid; page-break-after: avoid; }
+  #print-resume .pr-entry ul { margin-top: 2px; }
+  #print-resume .pr-entry li + li { margin-top: 1px; }
+  #print-resume .pr-tech { margin-top: 3px; }
+  #print-resume #print-projects .pr-entry + .pr-entry { margin-top: 6px; padding-top: 6px; }
+  html[lang="en"] #print-resume .pr-plain > li { grid-template-columns: 128px auto 1fr; }
+  /* A grouped project may split between its groups, so it can start in the space left on page 1. */
+  #print-resume #print-projects .pr-entry:has(.career-groups) { break-inside: auto; page-break-inside: auto; }
+  html[lang="en"] #print-resume .pr-section { margin-top: 5px; }
+  html[lang="en"] #print-resume .pr-section h2 { margin-bottom: 3px; padding-bottom: 2px; }
+  html[lang="en"] #print-resume .career-groups > li > b { font-size: 9.5pt; }
+  html[lang="en"] #print-resume .career-groups > li { font-size: 9pt; line-height: 1.25; }
+  html[lang="en"] #print-resume .career-groups li ul { font-size: 8.5pt; line-height: 1.25; }
+  html[lang="en"] #print-resume .career-groups > li + li { margin-top: 3px; }
+  html[lang="en"] #print-resume #print-projects .pr-entry + .pr-entry { margin-top: 4px; padding-top: 4px; }
+}
