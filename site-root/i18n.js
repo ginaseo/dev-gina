@@ -102,7 +102,7 @@ var I18N = {
     'etc.c1.li2': '커스텀 해치 패턴 제작을 통한 반복 제도 작업 효율화 및 팀 배포',
     'etc.c2.title': 'SNK특허법률사무소 · 대리 <span class="tag-nondev">비개발</span>',
     'etc.c2.date': '2015.03 – 2018.04',
-    'etc.c2.meta': '특허·디자인 출원 대리 사무소',
+    'etc.c2.meta': '특허·디자인 출원 사무소',
     'etc.c3.title': '캐나다 어학연수',
     'etc.c3.date': '',
     'etc.c3.li1': '영어 일상 회화 가능',
