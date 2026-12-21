@@ -99,7 +99,6 @@
     wrap.appendChild(head);
 
     wrap.appendChild(dEl('div', isPrint ? 'pr-meta' : 'meta', 'projects.' + id + '.meta'));
-    wrap.appendChild(dEl('p', isPrint ? 'pr-quote' : 'quote', 'projects.' + id + '.quote'));
 
     var ul = dEl('ul', PROJECT_META[id].groups ? 'career-groups' : null);
     PROJECT_META[id].bullets.forEach(function (bulletKey) {

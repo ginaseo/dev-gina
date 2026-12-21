@@ -43,17 +43,15 @@ var I18N = {
 
     'projects.p1.title': 'Hermes Knowledge Engine · KRX Brief | 개인 지식·데이터 자동화',
     'projects.p1.date': '2026.06 – 현재',
-    'projects.p1.quote': '대화 기록을 지식베이스에 자동 축적하고 주식 브리핑을 생성하는 도구',
     'projects.p1.meta': '',
-    'projects.p1.li1': '<b>Hermes Knowledge Engine</b><ul><li>Slack·Claude Code 대화를 LLM으로 요약해 Obsidian에 자동 축적</li><li>MCP 서버를 구현해 다른 AI 도구에서도 축적한 지식 검색</li><li>바뀐 대화만 요약하고 응답을 캐시해 LLM 호출 절약</li></ul>',
-    'projects.p1.li2': '<b>KRX Brief</b><ul><li>KRX·OpenDART 데이터를 수집해 영업일 주식 브리핑 91회 생성 (2026.07 – 11)</li><li>GitHub Actions로 수집·요약·저장 자동화, 테스트와 실행 결과로 코드 검수</li></ul>',
+    'projects.p1.li1': '<b>Hermes Knowledge Engine</b><ul><li>Slack·Claude Code 대화 요약 파이프라인 구현 (LLM → Obsidian)</li><li>MCP 서버를 구현해 다른 AI 도구에서도 축적한 지식 검색</li><li>바뀐 대화만 요약하고 응답을 캐시해 LLM 호출 절약</li></ul>',
+    'projects.p1.li2': '<b>KRX Brief</b><ul><li>KRX·OpenDART 수집·요약·저장을 GitHub Actions로 자동화 (영업일 91회 실행)</li><li>테스트와 실행 결과로 코드 검수</li></ul>',
     'projects.p1.tech': '<b>Tech</b> Python · MCP · LLM · Obsidian · Slack API · KRX/OpenDART API · GitHub Actions',
     'projects.p1.link': '<b>Link</b> <a href="https://github.com/ginaseo/hermes-knowledge-engine">Hermes GitHub</a> · <a href="https://github.com/ginaseo/krxbrief">KRX GitHub</a>',
 
 
     'projects.p5.title': 'PassFlow | 자격증 필기 CBT 웹앱',
     'projects.p5.date': '2026.07 – 2026.08',
-    'projects.p5.quote': '자격증 필기시험을 풀고 오답을 복습하는 CBT 웹 서비스',
     'projects.p5.meta': '',
     'projects.p5.li1': 'Next.js로 학습 모드·시험 모드를 나눠 구현',
     'projects.p5.li2': '정답 노출과 조작을 막기 위해 채점 로직을 서버 API로 분리',
@@ -145,17 +143,15 @@ var I18N = {
 
     'projects.p1.title': 'Hermes Knowledge Engine · KRX Brief | Personal Knowledge & Data Automation',
     'projects.p1.date': '2026.06 – Present',
-    'projects.p1.quote': 'Tools that automatically accumulate conversation logs into a knowledge base and generate stock briefings',
     'projects.p1.meta': '',
-    'projects.p1.li1': '<b>Hermes Knowledge Engine</b><ul><li>Summarized Slack and Claude Code conversations with an LLM and stored them in Obsidian automatically</li><li>Built an MCP server so other AI tools can search the knowledge base</li><li>Summarized only changed conversations and cached responses to save LLM calls</li></ul>',
-    'projects.p1.li2': '<b>KRX Brief</b><ul><li>Generated 91 business-day stock briefings from KRX and OpenDART data (2026.07 – 11)</li><li>Automated collection, summary and storage with GitHub Actions; checked code with tests and actual runs</li></ul>',
+    'projects.p1.li1': '<b>Hermes Knowledge Engine</b><ul><li>Built a summary pipeline for Slack and Claude Code conversations (LLM → Obsidian)</li><li>Built an MCP server so other AI tools can search the knowledge base</li><li>Summarized only changed conversations and cached responses to save LLM calls</li></ul>',
+    'projects.p1.li2': '<b>KRX Brief</b><ul><li>Automated KRX/OpenDART collection, summary and storage with GitHub Actions (91 business-day runs)</li><li>Checked code with tests and actual runs</li></ul>',
     'projects.p1.tech': '<b>Tech</b> Python · MCP · LLM · Obsidian · Slack API · KRX/OpenDART API · GitHub Actions',
     'projects.p1.link': '<b>Link</b> <a href="https://github.com/ginaseo/hermes-knowledge-engine">Hermes GitHub</a> · <a href="https://github.com/ginaseo/krxbrief">KRX GitHub</a>',
 
 
     'projects.p5.title': 'PassFlow | Certification CBT Web App',
     'projects.p5.date': '2026.07 – 2026.08',
-    'projects.p5.quote': 'A CBT web service for taking certification written exams and reviewing wrong answers',
     'projects.p5.meta': '',
     'projects.p5.li1': 'Built separate study and exam modes with Next.js',
     'projects.p5.li2': 'Moved grading logic to a server API to prevent answer exposure and tampering',
