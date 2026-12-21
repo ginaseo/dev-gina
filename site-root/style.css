@@ -103,9 +103,15 @@ h3 { font-size: 14px; font-weight: 700; margin: 0; }
 .career-groups > li + li { margin-top: 16px; }
 .career-groups > li > b { font-size: 13px; line-height: 1.5; word-break: keep-all; }
 #projects .entry .career-groups { margin-left: 0; }
-#careers .entry .career-groups li ul, #projects .entry .career-groups li ul { margin-left: 0; font-size: 12.5px; list-style-type: disc; margin-top: 4px; padding-left: 18px; line-height: 1.7; }
-#careers .entry .career-groups li ul li + li, #projects .entry .career-groups li ul li + li { margin-top: 3px; }
+#careers .entry .career-groups li ul, #training .entry .career-groups li ul, #projects .entry .career-groups li ul { margin-left: 0; font-size: 12.5px; list-style-type: disc; margin-top: 4px; padding-left: 18px; line-height: 1.7; }
+#careers .entry .career-groups li ul li + li, #training .entry .career-groups li ul li + li, #projects .entry .career-groups li ul li + li { margin-top: 3px; }
 .career-groups + .tech { margin-top: 16px; }
+#careers .entry .career-groups, #training .entry .career-groups { padding-left: 16px; }
+.group-meta { font-size: 12px; color: var(--sub); margin-top: 2px; }
+/* Dual-diploma note: inline on screen, a bullet like Additional Information in print. */
+.dual-list { display: none; }
+#print-resume .dual-list { display: block; }
+#print-resume .dual-note { display: none; }
 .entry { margin-top: 22px; }
 .entry:first-child { margin-top: 0; }
 .entry-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
@@ -139,7 +145,7 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
 #progress-fill { height: 100%; background: var(--filled-line); width: 0%; transition: width .1s linear; }
 #page-shell { position: relative; background: var(--bg); min-height: 100vh; }
 #bottom-spacer { min-height: 100vh; }
-#education h3, #training h3 { display: inline; font-size: 13px; }
+#education h3 { display: inline; font-size: 13px; }
 #education > .section-body > ul.plain > li + li, #training > .section-body > ul.plain > li + li { margin-top: 8px; }
 #education li ul, #training li ul { list-style-type: disc; margin-top: 4px; }
 #education li ul li + li, #training li ul li + li { margin-top: 4px; }
@@ -294,6 +300,8 @@ p { font-size: 13px; line-height: 1.8; margin: 0; }
   #print-resume .career-groups > li > b { font-size: 10pt; line-height: 1.35; }
   #print-resume .career-groups li ul { margin-left: 0; font-size: 9pt; list-style-type: disc; margin-top: 3px; padding-left: 14px; }
   #print-resume .career-groups li ul li + li { margin-top: 1px; }
+  #print-resume .pr-section:not(#print-projects) .career-groups { padding-left: 12px; }
+  #print-resume .group-meta { font-size: 9pt; color: oklch(40% 0.01 80); margin-top: 1px; }
   .pr-subhead { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin-top: 9px; color: oklch(45% 0.01 80); }
   .pr-section-flow .pr-entry ul { margin-left: 12px; }
   .pr-entry ul { font-size: 10.5pt; line-height: 1.4; margin: 6px 0 0; padding-left: 16px; }

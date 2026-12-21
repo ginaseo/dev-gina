@@ -3,10 +3,10 @@
     { id: 'about', color: 'var(--sky)' },
     { id: 'skills', color: 'var(--blue)', num: 1 },
     { id: 'stack', color: 'var(--green)', num: 2 },
-    { id: 'education', color: 'var(--gold)', num: 3 },
-    { id: 'careers', color: 'var(--red)', num: 4 },
+    { id: 'careers', color: 'var(--red)', num: 3 },
+    { id: 'training', color: 'var(--gold)', num: 4 },
     { id: 'projects', color: 'var(--purple)', num: 5 },
-    { id: 'training', color: 'var(--gold)', num: 6 },
+    { id: 'education', color: 'var(--gold)', num: 6 },
     { id: 'certs', color: 'var(--sky)', num: 7 },
     { id: 'etc', color: 'var(--orange)', num: 8 },
   ];
@@ -42,15 +42,13 @@
   // Every id used in VARIANT_CONFIG[*].projects below must have a matching entry here (renderResume throws otherwise).
   var PROJECT_META = {
     p1: { bullets: ['li1', 'li2'], groups: true },
-    p3: { bullets: ['li1', 'li2', 'li3'] },
-    p4: { bullets: ['li1', 'li2', 'li3'] },
     p5: { bullets: ['li1', 'li2', 'li3'] },
   };
 
   var VARIANT_CONFIG = {
-    master:  { projects: ['p3', 'p4', 'p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
-    backend: { projects: ['p3', 'p4', 'p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
-    ai:      { projects: ['p1', 'p5', 'p3', 'p4'], skills: ['li1', 'li2', 'li3', 'li4'] },
+    master:  { projects: ['p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
+    backend: { projects: ['p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
+    ai:      { projects: ['p1', 'p5'], skills: ['li1', 'li2', 'li3', 'li4'] },
   };
 
   function getVariant() {
@@ -63,16 +61,15 @@
 
   var variant = getVariant();
 
-  // AI variant: education goes below projects. Done here because the HTML shell is shared by all variants.
-  function moveEducationBelowProjects() {
-    document.getElementById('projects').after(document.getElementById('education'));
-    document.getElementById('print-projects').after(
-      document.querySelector('#print-resume [data-i18n="side.education"]').closest('section')
-    );
+  // AI variant: personal projects go right after careers. Done here because the HTML shell is shared by all variants.
+  function moveProjectsBelowCareers() {
+    var byId = function (id) { return document.getElementById(id); };
+    byId('careers').after(byId('projects'));
+    byId('print-careers').after(byId('print-projects'));
 
-    var ids = NAV_ORDER.map(function (entry) { return entry.id; });
-    var education = NAV_ORDER.splice(ids.indexOf('education'), 1)[0];
-    NAV_ORDER.splice(ids.indexOf('projects'), 0, education);
+    NAV_ORDER.sort(function (a, b) {
+      return byId(a.id).compareDocumentPosition(byId(b.id)) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+    });
 
     NAV_ORDER.forEach(function (entry, i) {
       var btn = sideNav.querySelector('[data-target="' + entry.id + '"]');
@@ -83,7 +80,7 @@
       document.querySelector('#' + entry.id + ' .section-num').textContent = i;
     });
   }
-  if (variant === 'ai') moveEducationBelowProjects();
+  if (variant === 'ai') moveProjectsBelowCareers();
 
   function dEl(tag, cls, i18nKey) {
     var el = document.createElement(tag);
